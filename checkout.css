@@ -494,18 +494,11 @@ img {
   color: var(--cornflower-blue);
 }
 
-.plan-comparison-group th {
-  background-color: var(--gray-5-hover);
-  color: var(--text-muted);
-  font-size: 12px;
-  font-weight: 700;
-}
-
 .plan-comparison-unavailable {
   color: var(--50-grey);
 }
 
-.plan-comparison-table tbody:last-child tr:last-child > * {
+.plan-comparison-table tbody tr:last-child > * {
   border-bottom: 0;
 }
 
