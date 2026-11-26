@@ -354,25 +354,15 @@ img {
 }
 
 .plan-level {
-  display: inline-flex;
+  display: block;
   flex: none;
-  gap: 3px;
 }
 
-.plan-level > span {
-  width: 8px;
-  height: 8px;
-  display: grid;
-  place-items: center;
-}
-
-.plan-level > span::before {
-  content: "";
-  box-sizing: border-box;
-  width: 5.66px;
-  height: 5.66px;
-  border: 1px solid #6b6b6b;
-  transform: rotate(45deg);
+.plan-level > use {
+  fill: none;
+  stroke: #777;
+  stroke-width: .75;
+  stroke-linejoin: round;
 }
 
 .plan-level[data-level="1"] {
@@ -391,12 +381,12 @@ img {
   color: var(--cornflower-blue);
 }
 
-.plan-level > :first-child::before,
-.plan-level[data-level="2"] > :nth-child(2)::before,
-.plan-level[data-level="3"] > :nth-child(-n+3)::before,
-.plan-level[data-level="4"] > span::before {
-  background-color: currentColor;
-  border-color: currentColor;
+.plan-level > :first-child,
+.plan-level[data-level="2"] > :nth-child(2),
+.plan-level[data-level="3"] > :nth-child(-n+3),
+.plan-level[data-level="4"] > use {
+  fill: currentColor;
+  stroke: currentColor;
 }
 
 .n-plan-price-old-copy {
