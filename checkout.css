@@ -165,7 +165,7 @@ img {
   margin-left: auto;
   margin-right: auto;
   position: relative;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .anchor-link {
@@ -228,7 +228,7 @@ img {
   max-width: 100vw;
   padding: 64px 48px 48px;
   position: relative;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .n-body {
@@ -431,35 +431,21 @@ img {
   display: inline;
 }
 
-.plan-comparison-toggle:focus-visible,
-.plan-comparison-scroll:focus-visible {
+.plan-comparison-toggle:focus-visible {
   outline: 2px solid var(--cornflower-blue);
   outline-offset: 3px;
 }
 
 .plan-comparison-panel {
   margin-top: 20px;
-}
-
-.plan-comparison-hint {
-  display: none;
-  margin: 0 0 8px;
-  color: var(--text-muted);
-  font-size: 12px;
-}
-
-.plan-comparison-scroll {
-  max-height: min(70vh, 640px);
-  overflow: auto;
+  overflow: clip;
   border: 1px solid var(--stroke);
   border-radius: 16px;
   background-color: var(--gray-5);
-  scrollbar-color: var(--50-grey) var(--gray-5);
 }
 
 .plan-comparison-table {
   width: 100%;
-  min-width: 34rem;
   border-spacing: 0;
   table-layout: fixed;
   text-align: center;
@@ -487,29 +473,24 @@ img {
 }
 
 .plan-comparison-table thead th:first-child {
-  z-index: 3;
   width: clamp(9rem, 30vw, 22rem);
 }
 
 .plan-comparison-table thead th:first-child,
 .plan-comparison-table th[scope="row"] {
-  position: sticky;
-  left: 0;
   border-right: 1px solid var(--stroke);
 }
 
 .plan-comparison-table th[scope="row"] {
-  z-index: 1;
-  background-color: var(--gray-5);
   color: var(--85-gray);
   font-weight: 500;
 }
 
-.plan-comparison-table tr > :nth-child(4) {
+.plan-comparison-table tr > :nth-child(5) {
   background-color: var(--tradingview-blue);
 }
 
-.plan-comparison-table thead th:nth-child(4) {
+.plan-comparison-table thead th:nth-child(5) {
   color: var(--cornflower-blue);
 }
 
@@ -518,11 +499,6 @@ img {
   color: var(--text-muted);
   font-size: 12px;
   font-weight: 700;
-}
-
-.plan-comparison-group span {
-  position: sticky;
-  left: 16px;
 }
 
 .plan-comparison-unavailable {
@@ -534,8 +510,26 @@ img {
 }
 
 @media screen and (max-width: 641px) {
-  .plan-comparison-hint {
-    display: block;
+  .plan-comparison-table {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .plan-comparison-table th,
+  .plan-comparison-table td {
+    padding-inline: 4px;
+  }
+
+  .plan-comparison-table th:first-child {
+    padding-inline: 8px;
+  }
+
+  .plan-comparison-table thead th:first-child {
+    width: 36%;
+  }
+
+  .plan-comparison-table thead th:last-child {
+    width: 23%;
   }
 }
 
