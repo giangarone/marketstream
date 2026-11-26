@@ -336,6 +336,8 @@ img {
 }
 
 .div-block-432 {
+  flex-wrap: wrap;
+  gap: 6px 8px;
   justify-content: space-between;
   align-items: center;
   width: 100%;
@@ -620,12 +622,12 @@ img {
 }
 
 .n-billed {
-  color: var(--50-grey);
-  letter-spacing: -.25px;
+  color: var(--60-gray);
+  letter-spacing: -.4px;
   font-family: Plus Jakarta Sans, sans-serif;
   font-size: 14px;
   font-weight: 500;
-  line-height: 100%;
+  line-height: 1.35;
 }
 
 .n-off-tag {
@@ -647,16 +649,12 @@ img {
   border-color: #3983f7;
 }
 
-.n-off-tag.n-off-tag-popular {
-  border-color: #242424;
-}
-
-.n-yearly-plans .n-off-tag:not(.popular) {
+.n-checkout-plans .n-off-tag:not(.popular) {
   background-color: #212b12;
   border-color: #a7ff33;
 }
 
-.n-yearly-plans .n-off-tag:not(.popular) .n-off-tag-text {
+.n-checkout-plans .n-off-tag:not(.popular) .n-off-tag-text {
   color: #a7ff33;
 }
 
@@ -774,6 +772,7 @@ img {
 .div-block-434 {
   grid-column-gap: 6px;
   grid-row-gap: 6px;
+  flex-wrap: wrap;
   justify-content: flex-start;
   align-items: center;
   display: flex;
