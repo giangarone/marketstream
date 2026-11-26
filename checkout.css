@@ -526,6 +526,18 @@ img {
   width: clamp(9rem, 30vw, 22rem);
 }
 
+.plan-comparison-plan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 8px;
+}
+
+.plan-comparison-plan .plan-level {
+  max-width: 100%;
+  height: auto;
+}
+
 .plan-comparison-table thead th:first-child,
 .plan-comparison-table th[scope="row"] {
   border-right: 1px solid var(--stroke);
@@ -546,6 +558,12 @@ img {
 
 .plan-comparison-table tbody tr:last-child > * {
   border-bottom: 0;
+}
+
+@media screen and (max-width: 767px) {
+  .plan-comparison-plan {
+    flex-direction: column;
+  }
 }
 
 @media screen and (max-width: 641px) {
