@@ -498,11 +498,7 @@ img {
 }
 
 .plan-comparison-table tr > :nth-child(5) {
-  background-color: var(--tradingview-blue);
-}
-
-.plan-comparison-table thead th:nth-child(5) {
-  color: var(--cornflower-blue);
+  background-color: #0d121a;
 }
 
 .plan-comparison-unavailable {
