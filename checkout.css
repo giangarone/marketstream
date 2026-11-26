@@ -390,6 +390,155 @@ img {
   border-color: #4d93ff;
 }
 
+.plan-comparison {
+  width: 100%;
+  margin-top: 28px;
+  color: var(--soft-white);
+  font: 500 14px/1.5 Plus Jakarta Sans, sans-serif;
+}
+
+.plan-comparison .plan-comparison-toggle {
+  gap: 12px;
+  width: fit-content;
+  margin-inline: auto;
+  padding-inline: 20px;
+  list-style: none;
+}
+
+.plan-comparison-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.plan-comparison-toggle::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.plan-comparison[open] .plan-comparison-toggle::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.plan-comparison-hide,
+.plan-comparison[open] .plan-comparison-show {
+  display: none;
+}
+
+.plan-comparison[open] .plan-comparison-hide {
+  display: inline;
+}
+
+.plan-comparison-toggle:focus-visible,
+.plan-comparison-scroll:focus-visible {
+  outline: 2px solid var(--cornflower-blue);
+  outline-offset: 3px;
+}
+
+.plan-comparison-panel {
+  margin-top: 20px;
+}
+
+.plan-comparison-hint {
+  display: none;
+  margin: 0 0 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.plan-comparison-scroll {
+  max-height: min(70vh, 640px);
+  overflow: auto;
+  border: 1px solid var(--stroke);
+  border-radius: 16px;
+  background-color: var(--gray-5);
+  scrollbar-color: var(--50-grey) var(--gray-5);
+}
+
+.plan-comparison-table {
+  width: 100%;
+  min-width: 34rem;
+  border-spacing: 0;
+  table-layout: fixed;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.plan-comparison-table th,
+.plan-comparison-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--stroke);
+}
+
+.plan-comparison-table th:first-child {
+  padding-inline: 16px;
+  text-align: left;
+}
+
+.plan-comparison-table thead th {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  padding-block: 14px;
+  background-color: var(--gray-5-hover);
+  font-weight: 700;
+}
+
+.plan-comparison-table thead th:first-child {
+  z-index: 3;
+  width: clamp(9rem, 30vw, 22rem);
+}
+
+.plan-comparison-table thead th:first-child,
+.plan-comparison-table th[scope="row"] {
+  position: sticky;
+  left: 0;
+  border-right: 1px solid var(--stroke);
+}
+
+.plan-comparison-table th[scope="row"] {
+  z-index: 1;
+  background-color: var(--gray-5);
+  color: var(--85-gray);
+  font-weight: 500;
+}
+
+.plan-comparison-table tr > :nth-child(4) {
+  background-color: var(--tradingview-blue);
+}
+
+.plan-comparison-table thead th:nth-child(4) {
+  color: var(--cornflower-blue);
+}
+
+.plan-comparison-group th {
+  background-color: var(--gray-5-hover);
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.plan-comparison-group span {
+  position: sticky;
+  left: 16px;
+}
+
+.plan-comparison-unavailable {
+  color: var(--50-grey);
+}
+
+.plan-comparison-table tbody:last-child tr:last-child > * {
+  border-bottom: 0;
+}
+
+@media screen and (max-width: 641px) {
+  .plan-comparison-hint {
+    display: block;
+  }
+}
+
 .nn-plan-head {
   flex-flow: column;
   justify-content: flex-start;
@@ -449,6 +598,15 @@ img {
 
 .n-off-tag.n-off-tag-popular {
   border-color: #242424;
+}
+
+.n-yearly-plans .n-off-tag:not(.popular) {
+  background-color: #212b12;
+  border-color: #a7ff33;
+}
+
+.n-yearly-plans .n-off-tag:not(.popular) .n-off-tag-text {
+  color: #a7ff33;
 }
 
 .n-off-tag-text {
