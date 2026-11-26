@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marketstream Checkout</title>
   <link href="checkout.css" rel="stylesheet">
+  <script src="checkout-aurora.js" defer></script>
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
   <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
@@ -35,6 +36,7 @@
           <div id="monthly-yearly" class="anchor-link monthly-yearly-anchor"></div>
         </div>
         <div class="n-checkout-plans n-monthly-plans checkout-with-terminal">
+          <canvas class="checkout-aurora" aria-hidden="true"></canvas>
           <div class="nn-checkout-plan">
             <div class="nn-plan-head">
               <div class="div-block-432">
@@ -44,7 +46,7 @@
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$84.00</div>
+                <div class="n-plan-price-old-copy">$70.53</div>
                 <div class="n-plan-price-copy-copy">$67.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">Billed monthly</div>
               </div>
@@ -105,7 +107,7 @@
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$156.00</div>
+                <div class="n-plan-price-old-copy">$123.16</div>
                 <div class="n-plan-price-copy-copy">$117.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">Billed monthly</div>
               </div>
@@ -178,7 +180,7 @@
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$212.00</div>
+                <div class="n-plan-price-old-copy">$156.84</div>
                 <div class="n-plan-price-copy-copy">$149.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">Billed monthly</div>
               </div>
@@ -250,7 +252,7 @@
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$306.00</div>
+                <div class="n-plan-price-old-copy">$209.47</div>
                 <div class="n-plan-price-copy-copy">$199.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">Billed monthly</div>
               </div>
@@ -309,11 +311,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Pro</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 25%</div>
+                  <div class="n-off-tag-text">Save 35%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$82.67</div>
+                <div class="n-plan-price-old-copy">$62.69</div>
                 <div class="n-plan-price-copy-copy">$40.75<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$489.00 billed yearly</div>
               </div>
@@ -370,11 +372,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Plus</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 30%</div>
+                  <div class="n-off-tag-text">Save 40%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$183.08</div>
+                <div class="n-plan-price-old-copy">$98.33</div>
                 <div class="n-plan-price-copy-copy">$59.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$708.00 billed yearly</div>
               </div>
@@ -443,11 +445,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Ultra</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 35%</div>
+                  <div class="n-off-tag-text">Save 45%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$242.67</div>
+                <div class="n-plan-price-old-copy">$216.36</div>
                 <div class="n-plan-price-copy-copy">$119.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$1428.00 billed yearly</div>
               </div>
@@ -514,12 +516,12 @@
                     <div class="n-off-tag-text">Popular</div>
                   </div>
                   <div class="n-off-tag n-off-tag-popular">
-                    <div class="n-off-tag-text">Save 40%</div>
+                    <div class="n-off-tag-text">Save 50%</div>
                   </div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$282.67</div>
+                <div class="n-plan-price-old-copy">$338.00</div>
                 <div class="n-plan-price-copy-copy">$169.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$2028.00 billed yearly</div>
               </div>
@@ -578,11 +580,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Pro</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 25%</div>
+                  <div class="n-off-tag-text">Save 35%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$282.67</div>
+                <div class="n-plan-price-old-copy">$62.69</div>
                 <div class="n-plan-price-copy-copy">$40.75<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$489.00 billed yearly</div>
               </div>
@@ -639,11 +641,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Plus</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 30%</div>
+                  <div class="n-off-tag-text">Save 40%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$183.08</div>
+                <div class="n-plan-price-old-copy">$98.33</div>
                 <div class="n-plan-price-copy-copy">$59.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$708.00 billed yearly</div>
               </div>
@@ -712,11 +714,11 @@
               <div class="div-block-432">
                 <div class="n-plan-name-copy">Ultra</div>
                 <div class="n-off-tag">
-                  <div class="n-off-tag-text">Save 35%</div>
+                  <div class="n-off-tag-text">Save 45%</div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$84.29</div>
+                <div class="n-plan-price-old-copy">$216.36</div>
                 <div class="n-plan-price-copy-copy">$119.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$1428.00 billed yearly</div>
               </div>
@@ -783,12 +785,12 @@
                     <div class="n-off-tag-text">Popular</div>
                   </div>
                   <div class="n-off-tag n-off-tag-popular">
-                    <div class="n-off-tag-text">Save 40%</div>
+                    <div class="n-off-tag-text">Save 50%</div>
                   </div>
                 </div>
               </div>
               <div class="div-800">
-                <div class="n-plan-price-old-copy">$53.33</div>
+                <div class="n-plan-price-old-copy">$338.00</div>
                 <div class="n-plan-price-copy-copy">$169.00<span class="text-span-70">/mo</span></div>
                 <div class="n-billed">$2028.00 billed yearly</div>
               </div>
@@ -1248,9 +1250,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const tabs = document.querySelectorAll(".nn-tab-link");
   const monthly = document.querySelector(".n-monthly-plans");
   const yearly = document.querySelector(".n-yearly-plans");
+  const aurora = document.querySelector(".checkout-aurora");
   function switchPlans(showMonthly) {
     monthly.style.display = showMonthly ? "flex" : "none";
     yearly.style.display = showMonthly ? "none" : "flex";
+    const activePlans = showMonthly ? monthly : yearly;
+    if (aurora.parentElement !== activePlans) activePlans.prepend(aurora);
     tabs[0].classList.toggle("is-active", showMonthly);
     tabs[1].classList.toggle("is-active", !showMonthly);
   }

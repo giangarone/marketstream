@@ -256,6 +256,17 @@ img {
   place-items: stretch stretch;
   width: 100%;
   display: flex;
+  position: relative;
+}
+
+.checkout-aurora {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 50vw);
+  width: 100vw;
+  height: 100%;
+  pointer-events: none;
+  z-index: -2;
 }
 
 .n-checkout-plans.n-yearly-plans, .n-checkout-plans.n-yearly-plans.checkout-with-terminal {
@@ -495,7 +506,7 @@ img {
 }
 
 .plan-comparison-unavailable {
-  color: var(--50-grey);
+  color: #2f2f2f;
 }
 
 .plan-comparison-table tbody tr:last-child > * {
@@ -668,7 +679,7 @@ img {
 }
 
 .nn-checkout-plan {
-  border: .5px solid var(--stroke);
+  border: 1px solid var(--stroke);
   background-color: var(--gray-5);
   border-radius: 24px;
   flex-flow: column;
@@ -679,10 +690,32 @@ img {
   overflow: hidden;
 }
 
+@property --plan-stroke-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
 .nn-checkout-plan.most-popular-plan {
-  background-color: #0c0c0c;
-  background-image: linear-gradient(#0f1b3030, #3983f730);
-  border-color: #3983f7;
+  border-color: transparent;
+  background:
+    linear-gradient(#0f1b3030, #3983f730) padding-box,
+    linear-gradient(#0c0c0c, #0c0c0c) padding-box,
+    conic-gradient(from var(--plan-stroke-angle, 0deg),
+      transparent 0deg 110deg, rgb(37 99 235 / 72%) 136deg, rgb(96 165 250 / 85%) 155deg, #bfdbfe 172deg,
+      transparent 180deg 270deg, #2563eb 310deg, #60a5fa 335deg, #eff8ff 352deg, transparent 360deg) border-box,
+    #283f61;
+  animation: plan-stroke-orbit 6s linear infinite;
+}
+
+@keyframes plan-stroke-orbit {
+  to { --plan-stroke-angle: 360deg; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nn-checkout-plan.most-popular-plan {
+    animation: none;
+  }
 }
 
 .div-block-434 {
@@ -932,12 +965,13 @@ body {
   position: absolute;
   inset: 0;
   background-image:
-  linear-gradient(rgba(168, 255, 62, 0.04) 1px, transparent 1px),
-  linear-gradient(90deg, rgba(168, 255, 62, 0.06) 1px, transparent 1px);
-  background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 80% 80% at 60% 40%, black 0%, transparent 70%);
+    linear-gradient(rgb(170 170 170 / 7%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(170 170 170 / 7%) 1px, transparent 1px);
+  background-size: clamp(32px, 4vw, 56px) clamp(32px, 4vw, 56px);
+  background-position: center;
+  mask-image: radial-gradient(ellipse 60% 65% at 50% 45%, #000 15%, rgb(0 0 0 / 65%) 45%, transparent 80%);
   pointer-events: none;
-  z-index: 0;
+  z-index: -1;
 }
 
 *:focus {
