@@ -498,17 +498,6 @@ img {
   position: relative;
 }
 
-.checkout-item-text-div.bar-div {
-  grid-column-gap: 4px;
-  grid-row-gap: 4px;
-}
-
-.checkout-item-text-div.stat-div {
-  flex-flow: row;
-  justify-content: space-between;
-  align-items: center;
-}
-
 .nn-plan-desc {
   color: var(--text-muted);
   margin-top: 16px;
@@ -640,46 +629,6 @@ img {
   width: 14px;
 }
 
-.plan-bar-fill {
-  background-color: var(--70-grey);
-  border-radius: 9999px;
-  width: 0%;
-  height: 4px;
-}
-
-.plan-bar-fill.popular {
-  background-color: #3983f7;
-}
-
-.plan-bar {
-  background-color: var(--13-gray);
-  border-radius: 9999px;
-  width: 100%;
-  height: 4px;
-}
-
-.plan-bar.popular {
-  background-color: #2e394b;
-}
-
-.checkout-bars {
-  grid-column-gap: 12px;
-  grid-row-gap: 12px;
-  border-top: .5px solid var(--stroke);
-  flex-flow: column;
-  justify-content: flex-start;
-  align-items: flex-start;
-  width: 100%;
-  margin-top: auto;
-  margin-bottom: 16px;
-  padding-top: 16px;
-  display: flex;
-}
-
-.checkout-bars.popular {
-  border-top-color: #2e394b;
-}
-
 .regular-check-items {
   grid-column-gap: 12px;
   grid-row-gap: 12px;
@@ -689,15 +638,6 @@ img {
   width: 100%;
   margin-bottom: 16px;
   display: flex;
-}
-
-.bar-stat-number {
-  color: var(--85-gray);
-  margin-top: -2px;
-  font-family: Plus Jakarta Sans, sans-serif;
-  font-size: 12px;
-  font-weight: 500;
-  line-height: 150%;
 }
 
 .plan-tooltip {
