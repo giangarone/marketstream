@@ -489,13 +489,16 @@ img {
 .checkout-item-text-div {
   grid-column-gap: 2px;
   grid-row-gap: 2px;
-  cursor: help;
   flex-flow: column;
   justify-content: flex-start;
   align-items: flex-start;
   width: 100%;
   display: flex;
   position: relative;
+}
+
+.checkout-item-text-div:has(> .plan-tooltip) {
+  cursor: help;
 }
 
 .nn-plan-desc {
@@ -852,7 +855,7 @@ body {
   transform: translateY(0);
 }
 
-.checkout-item-text-div:hover .plan-text-headline {
+.checkout-item-text-div:has(> .plan-tooltip):hover .plan-text-headline {
   text-decoration: underline dotted #b3b3b3;
 }
 
